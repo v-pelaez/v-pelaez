@@ -68,7 +68,7 @@ h1 .x{font-family:'F';font-style:italic;font-weight:300;font-size:1.45em;line-he
 <div class="row top"><div class="label kicker"><i></i>Available for work</div><div class="place">Huelva, Spain</div></div>
 <h1>Víctor <span class="x">P</span>eláez</h1>
 <div class="rule"></div>
-<div class="row bottom"><div class="role">Full-stack developer · backend focus</div><div class="stack">TypeScript · NestJS · PostgreSQL · Vue</div></div>
+<div class="row bottom"><div class="role">Full-stack developer</div><div class="stack">TypeScript · NestJS · PostgreSQL · Vue</div></div>
 <div class="bar"></div>
 </body></html>`
 }
