@@ -1,0 +1,4 @@
+node_modules/
+# The source photo is never committed: this repository is public
+*.jpg
+*.jpeg
