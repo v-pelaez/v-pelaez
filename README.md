@@ -22,7 +22,7 @@ Full-stack developer: transactional APIs in **NestJS and PostgreSQL**, in strict
   <sub>Nuxt 4 · Vue 3 · TypeScript · Tailwind CSS · Cloudflare Workers · [Repository](https://github.com/v-pelaez/hnospelaez)</sub>
 - **[Oasis Climb UI](https://v-pelaez.github.io/oasis-climb-ui/)**: fictional climbing brand, refactored to be 67% lighter, with tests from 0 to 117 and 100 in SEO and accessibility.  
   <sub>Vue 3 · TypeScript · Vite · vue-i18n · Reka UI · Vitest · GitHub Actions · [Repository](https://github.com/v-pelaez/oasis-climb-ui)</sub>
-- **[Portfolio](https://vpelaez.com)**: my personal site in English and Spanish, with a case study for each project above and my CV. Statically generated, with typed content and automated accessibility checks.  
+- **[Portfolio](https://vpelaez.com)**: my personal site in English and Spanish, with a case study for each project above and my CV. Statically generated, with typed content and automated accessibility checks.  
   <sub>Nuxt 4 · Vue 3 · TypeScript · Tailwind CSS · Nuxt i18n · Vitest · GitHub Actions · Nginx · [Repository](https://github.com/v-pelaez/portfolio)</sub>
 
 **Experience:** Full-Stack Intern at Stemdo (Huelva, 2026), co-coordinating a 7-person Scrum team building an internal Vue/TypeScript and NestJS/PostgreSQL platform.
