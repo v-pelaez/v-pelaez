@@ -15,13 +15,13 @@ Full-stack developer: transactional APIs in **NestJS and PostgreSQL**, in strict
 ## Projects
 
 - **[gearflow-api](https://github.com/v-pelaez/gearflow-api)**: audiovisual rental API, a domain I know first-hand. A PostgreSQL `EXCLUDE` constraint blocks concurrent double-bookings (10 simultaneous requests: one `200`, nine `409`). Senior-reviewed.  
-  <sub>NestJS · TypeScript · PostgreSQL · Prisma · Vitest · Docker · GitHub Actions</sub>
+  <sub>NestJS · TypeScript · PostgreSQL · Prisma · Vitest · Docker · GitHub Actions · [Live demo](https://gearflow.vpelaez.com/demo) · [API docs](https://gearflow.vpelaez.com/api/docs)</sub>
   
 - **Compendium** (private repo): tabletop RPG wiki where each player sees only what their character knows. Live with real users; I'm the lead maintainer.  
-  <sub>NestJS · TypeORM · PostgreSQL · Vue 3 · PrimeVue · Tailwind CSS · Docker · Nginx</sub>
+  <sub>NestJS · TypeORM · PostgreSQL · Vue 3 · PrimeVue · Tailwind CSS · Docker · Nginx · [Case study](https://vpelaez.com/projects/compendium)</sub>
   
-- **[Hermanos Peláez](https://hermanospelaez.com)**: my family's carpentry workshop site, made from scratch. Replaced a €47/month WordPress plan; 100 in SEO and accessibility.  
-  <sub>Nuxt 4 · Vue 3 · TypeScript · Tailwind CSS · Cloudflare Workers · [Repository](https://github.com/v-pelaez/hnospelaez)</sub>
+- **[Hermanos Peláez](https://hermanospelaez.com)**: my family's carpentry workshop site, made from scratch. Replaced a €47/month WordPress plan with hosting at about €5/month; 100 in SEO and accessibility.  
+  <sub>Nuxt 4 · Vue 3 · TypeScript · Tailwind CSS · PrimeVue · Nginx · [Repository](https://github.com/v-pelaez/hnospelaez)</sub>
   
 - **[Oasis Climb UI](https://v-pelaez.github.io/oasis-climb-ui/)**: fictional climbing brand, refactored to be 67% lighter, with tests from 0 to 117 and 100 in SEO and accessibility.  
   <sub>Vue 3 · TypeScript · Vite · vue-i18n · Reka UI · Vitest · GitHub Actions · [Repository](https://github.com/v-pelaez/oasis-climb-ui)</sub>
