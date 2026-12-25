@@ -17,7 +17,7 @@ Full-stack developer: transactional APIs in **NestJS and PostgreSQL**, in strict
 - **[gearflow-api](https://github.com/v-pelaez/gearflow-api)**: audiovisual rental API, a domain I know first-hand. A PostgreSQL `EXCLUDE` constraint blocks concurrent double-bookings (10 simultaneous requests: one `200`, nine `409`). Senior-reviewed.  
   <sub>NestJS · TypeScript · PostgreSQL · Prisma · Vitest · Docker · GitHub Actions · [Live demo](https://gearflow.vpelaez.com/demo) · [API docs](https://gearflow.vpelaez.com/api/docs)</sub>
   
-- **Compendium** (private repo): tabletop RPG wiki where each player sees only what their character knows. Live with real users; I'm the lead maintainer.  
+- **[Compendium](https://vpelaez.com/projects/compendium)**: tabletop RPG wiki where each player sees only what their character knows. Live with real users; I'm the lead maintainer.  
   <sub>NestJS · TypeORM · PostgreSQL · Vue 3 · PrimeVue · Tailwind CSS · Docker · Nginx · [Case study](https://vpelaez.com/projects/compendium)</sub>
   
 - **[Hermanos Peláez](https://hermanospelaez.com)**: my family's carpentry workshop site, made from scratch. Replaced a €47/month WordPress plan with hosting at about €5/month; 100 in SEO and accessibility.  
